@@ -243,7 +243,7 @@ const Home = () => {
               </Link>
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-teal-600 px-8 py-4">
                 <Phone className="h-5 w-5 mr-2" />
-                +41 22 XXX XX XX
+                +41 22 987 59 17
               </Button>
             </div>
           </div>

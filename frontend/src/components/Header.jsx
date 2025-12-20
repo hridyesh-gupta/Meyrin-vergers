@@ -41,7 +41,7 @@ const Header = () => {
             </div>
             <div className="flex items-center space-x-1 text-teal-700">
               <Phone className="h-4 w-4" />
-              <span>+41 22 XXX XX XX</span>
+              <span>+41 22 987 59 17</span>
             </div>
           </div>
         </div>
@@ -79,9 +79,11 @@ const Header = () => {
                   {item.name}
                 </Link>
               ))}
-              <Button className="bg-teal-600 hover:bg-teal-700 text-white">
-                Prendre RDV
-              </Button>
+              {/* <Button className="bg-teal-600 hover:bg-teal-700 text-white">
+              <Link to="/contact">
+                  Prendre RDV
+                </Link>
+              </Button> */}
             </nav>
 
             {/* Mobile Menu Button */}
@@ -111,8 +113,10 @@ const Header = () => {
                     {item.name}
                   </Link>
                 ))}
-                <Button className="bg-teal-600 hover:bg-teal-700 text-white mt-2">
-                  Prendre RDV
+                <Button className="bg-teal-600 hover:bg-teal-700 text-white mt-2" onClick={() => setIsMenuOpen(false)}>
+                  <Link to="/contact">
+                    Prendre RDV
+                  </Link>
                 </Button>
               </nav>
             </div>

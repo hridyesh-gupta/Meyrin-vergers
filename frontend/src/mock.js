@@ -6,7 +6,7 @@ export const pharmacyInfo = {
   description: "Pharmacie moderne et accessible dans le quartier Vergers de Meyrin, face à l'hôpital. Personnel professionnel et conseils de qualité.",
   
   contact: {
-    phone: "+41 22 XXX XX XX",
+    phone: "+41 22 987 59 17",
     email: "info@pharmacie-meyrin.ch",
     address: {
       street: "Rue des Arpenteurs",

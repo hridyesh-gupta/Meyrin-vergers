@@ -98,7 +98,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-4 w-4 text-teal-600" />
-                <span className="text-sm text-gray-600">+41 22 XXX XX XX</span>
+                <span className="text-sm text-gray-600">+41 22 987 59 17</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-4 w-4 text-teal-600" />
@@ -116,12 +116,28 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-slate-200 mt-8 pt-6 text-center">
-          <p className="text-sm text-gray-500">
-            © 2024 Pharmacie Meyrin-Vergers. Tous droits réservés. | 
-            Pharmacie moderne et accessible dans le quartier Vergers de Meyrin.
-          </p>
+        <div className="border-t border-gray-800 mt-8 pt-8 text-black">
+          <div className="flex flex-col md:flex-row md:justify-between md:items-center text-center md:text-left gap-4">
+            
+            <p className="text-sm">
+              © 2025 Pharmacie Meyrin-Vergers. All rights reserved.
+            </p>
+
+            <span className="text-sm">
+              Developed and maintained with ❤️ by{" "}
+              <strong>
+                <a
+                  href="https://ai.hridx.tech/"
+                  className="text-teal-400 underline underline-offset-4"
+                >
+                  HridxAI...
+                </a>
+              </strong>
+            </span>
+
+          </div>
         </div>
+
       </div>
     </footer>
   );
